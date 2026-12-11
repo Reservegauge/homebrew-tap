@@ -1,6 +1,6 @@
 cask "reservegauge" do
-  version "1.0.141"
-  sha256 "bf07bf59fe844599b6b6df28afa8b7ef7ce618b303df42aa5939ff1a99234c44"
+  version "1.0.142"
+  sha256 "a12a89a082094ce3eed11a7da233017e0edd4fb46b6f73ff1450b6ac07046386"
 
   url "https://reservegauge.com/ReserveGauge.dmg"
   name "ReserveGauge"
