@@ -4,7 +4,7 @@ cask "reservegauge" do
 
   url "https://reservegauge.com/ReserveGauge.dmg"
   name "ReserveGauge"
-  desc "Menu-bar forecaster for Codex and Claude Code usage limits"
+  desc "Menu-bar forecaster for Codex, Claude Code, Grok and Google Antigravity usage limits"
   homepage "https://reservegauge.com/"
 
   # The app updates itself via Sparkle, so Homebrew shouldn't try to upgrade it.
